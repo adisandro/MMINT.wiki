@@ -1,3 +1,5 @@
+To use MMTF, one can either download the sources and then Run As -> Eclipse Application, or use the binary packages. The requirements must be met in both cases.
+
 ### Requirements
 
 Being a model management framework, MMTF uses many components from the Eclipse Modeling Project:
@@ -16,4 +18,4 @@ Being a model management framework, MMTF uses many components from the Eclipse M
 
 ### Binary packages
 
-To install MMTF, first add http://www.cs.toronto.edu/~modelling/mmtf/updates to the list of software sites in Eclipse (Help -> Install New Software -> Available Software Sites). Then, look under the "Modeling" category and install "MMTF". You can also install a selection of pre-packaged model types, relationship types and operators under the "Modelepedia" category.
+Binary packages for MMTF are also available, but they are created only when the version number in the sources gets increased. First add http://www.cs.toronto.edu/~modelling/mmtf/updates to the list of software sites in Eclipse (Help -> Install New Software -> Available Software Sites). Then, look under the "Modeling" category and install "MMTF". You can also install a selection of pre-packaged model types, relationship types and operators under the "Modelepedia" category.
