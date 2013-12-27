@@ -11,7 +11,7 @@ To install MMTF, first add http://www.cs.toronto.edu/~modelling/mmtf/updates to 
  * Papyrus UML
  * Xtext SDK
  * Acceleo
- * Henshin SDK - Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/nightly
+ * Henshin SDK - Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
  * (Required for Modelepedia ClassDiagram) ATL SDK
  * (Optional) Eugenia - Add the software site http://download.eclipse.org/epsilon/updates
  * (Optional) EMF Compare UML2 Integration
