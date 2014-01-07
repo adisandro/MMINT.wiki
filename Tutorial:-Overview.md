@@ -1,0 +1,1 @@
+The basic entities in MMTF are model types/instances, relationship types/instances and operators.
