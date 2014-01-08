@@ -1,0 +1,1 @@
+The core mega-modeling tool for users is the **Model Interconnection Diagram (MID)**, which allows all model management operations to be done in a graphical and intuitive way. One MID exists at the types level, while there can be any number of MIDs at the instances level.
