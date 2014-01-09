@@ -7,10 +7,10 @@ A model type is defined by a metamodel and represents a "language" (either domai
 
 Model types, relationship types and operators define the type system of MMTF.
 
-![Types](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/Overview/types.png)
+<br>![Types](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/Overview/types.png)<br>
 
 Model and relationship instances are created through MMTF and are typed, just like variables in a programming language. There is no artifact to show operators at the instance level, they are simply invoked on a number of inputs and produce a number of outputs.
 
-![Instances](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/Overview/instances.png)
+<br>![Instances](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/Overview/instances.png)
 
 [[&lt; prev|Tutorials]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-MID]]
