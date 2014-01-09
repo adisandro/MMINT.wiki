@@ -1,7 +1,7 @@
-### 1. [[Basics|Tutorial:-Basics]]
+### 1. [[Basics|1.-Basics]]
 
- 1.1 [[Overview|Tutorial:-Overview]]  
- 1.2 [[MID|Tutorial:-MID]]
+ 1.1 [[Overview|1.1-Basics:-Overview]]  
+ 1.2 [[MID|1.2-Basics:-MID]]
 
 ### 2. [[Models|Tutorial:-Models]]
 
