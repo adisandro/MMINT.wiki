@@ -13,4 +13,4 @@ Model and relationship instances are created and typed through MMTF, just like t
 
 <br>![Instances](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/Overview/instances.png)
 
-[[&lt; prev|Tutorials]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-MID]]
+[[&lt; prev|Tutorial:-Basics]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-MID]]
