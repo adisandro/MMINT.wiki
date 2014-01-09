@@ -1,4 +1,4 @@
-The core mega-modeling tool for users is the **Model Interconnection Diagram (MID)**, which allows all model management operations to be done in a graphical and intuitive way. One MID exists at the types level, while there can be any number of MIDs at the instances level.
+The core tool for users is the **Model Interconnection Diagram (MID)**, which allows all model management operations to be done in a graphical and intuitive way. The MID is a mega-model, used to manage a collection of models and relationships among them. One MID exists at the types level, while there can be any number of MIDs at the instances level.
 
 To open the Type MID, select `MMTF > Open Type MID` in the menu.
 
