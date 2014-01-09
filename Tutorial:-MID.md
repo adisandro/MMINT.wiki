@@ -1,10 +1,10 @@
 The core mega-modeling tool for users is the **Model Interconnection Diagram (MID)**, which allows all model management operations to be done in a graphical and intuitive way. One MID exists at the types level, while there can be any number of MIDs at the instances level.
 
-To open the Type MID, click on the _"MMTF"_ menu and then _"Open Type MID"_.
+To open the Type MID, select `MMTF > Open Type MID` in the menu.
 
 ![Open the Type MID](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/open_type_mid.png)
 
-An editor for the Type MID (file _"types.middiag"_) will be opened, showing the installed types.
+An editor for the Type MID (file _types.middiag_) will be opened, showing the installed types.
 
 ![Type MID](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/type_mid.png)
 
@@ -12,11 +12,11 @@ The above Type MID is a simplified version, stripped of many components for the 
 
 ![Type MID at MMTF installation](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/type_mid_at_installation.png)
 
-To create an Instance MID, click on the _"File"_ menu, then _"New"_, _"Other"_, select _"MID"_ under the _"MMTF"_ category and choose name and location.
+To create an Instance MID, select `File > New > Other` in the menu, then `MID` under the `MMTF` category and choose name and location.
 
 ![Create an Instance MID](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/create_instance_mid.png)
 
-An editor for the new Instance MID will be opened (file _"instances.middiag"_ in this case), empty at the beginning.
+An editor for the new Instance MID will be opened (file _instances.middiag_ in this case), empty at the beginning.
 
 ![Instance MID](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/instance_mid.png)
 
