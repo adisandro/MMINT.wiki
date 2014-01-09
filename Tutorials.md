@@ -5,7 +5,8 @@
 
 ### 2. Models
 
- 2.1 [[Model types|Tutorial:-Model-types]]
+ 2.1 [[Model types|Tutorial:-Model-types-(heavy)]]
+ 2.2 [[Model types|Tutorial:-Model-types-(light)]]
 
 ### 3. Relationships
 
