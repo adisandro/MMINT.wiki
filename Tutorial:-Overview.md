@@ -13,4 +13,4 @@ Model types, relationship types and operators define the type system of MMTF.
 
 Model and relationship instances are created through MMTF and are typed, just like variables in a programming language. There is no artifact to show operators at the instance level, they are simply invoked on a number of inputs and produce a number of outputs.
 
-[[&lt; prev|Tutorials]] | [[next &gt;|Tutorial:-MID]]
+[[&lt; prev|Tutorials]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-MID]]
