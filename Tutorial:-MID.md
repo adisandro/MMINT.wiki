@@ -20,4 +20,4 @@ An editor for the new Instance MID will be opened (file _instances.middiag_ in t
 
 ![Instance MID](https://raw.github.com/adisandro/MMTF/master/Instances/Wiki/images/MID/instance_mid.png)
 
-[[&lt; prev|Tutorial:-Overview]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-Model-types]]
+[[&lt; prev|Tutorial:-Overview]] | [[index|Tutorials]] | [[next &gt;|Tutorial:-Model-types-(heavy)]]
