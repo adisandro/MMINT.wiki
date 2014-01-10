@@ -12,4 +12,4 @@
 
 ### 4. Operators
 
-[[next &gt;|Tutorial:-Basics]]
+[[next &gt;|1.-Basics]]
