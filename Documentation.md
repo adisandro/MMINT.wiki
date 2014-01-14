@@ -6,7 +6,8 @@
 ### 2. [[Models|2.-Models]]
 
  2.1 [[Model types (heavy)|2.1-Models:-Model-types-(heavy)]]  
- 2.2 [[Model types (light)|2.2-Models:-Model-types-(light)]]
+ 2.2 [[Model types (light)|2.2-Models:-Model-types-(light)]]  
+ 2.3 [[Model instances|2.3-Models:-Model-instances]]
 
 ### 3. Relationships
 
