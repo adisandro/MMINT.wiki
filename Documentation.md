@@ -9,7 +9,7 @@
  2.2 [[Model types (light)|2.2-Models:-Model-types-(light)]]  
  2.3 [[Model instances|2.3-Models:-Model-instances]]
 
-### 3. Relationships
+### 3. [[Relationships|3.-Relationships]]
 
 ### 4. Operators
 
