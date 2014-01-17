@@ -7,3 +7,4 @@
 
 1. [Managing requirements uncertainty with partial models](http://link.springer.com/article/10.1007%2Fs00766-013-0170-y)
 2. [Transformation of Models Containing Uncertainty](http://link.springer.com/chapter/10.1007%2F978-3-642-41533-3_41)
+3. Lifting Model Transformations to Product Lines (to appear in ICSE 2014)
