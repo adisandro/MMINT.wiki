@@ -20,6 +20,8 @@ Being a model management framework, MMTF uses many components from the Eclipse M
 
 To import the sources in your Eclipse workspace, use `File > Import` and then `Projects from Git` under the `Git` category. Then, right-click on any project and `Run As > Eclipse Application`.
 
+Required projects are under the [Core](https://github.com/adisandro/MMTF/tree/master/Core) directory, recommended under [Core-Types](https://github.com/adisandro/MMTF/tree/master/Core-Types), optional under [Types](https://github.com/adisandro/MMTF/tree/master/Types). The [Instances](https://github.com/adisandro/MMTF/tree/master/Instances) directory contains artifacts created through MMTF for various papers, and [Tests](https://github.com/adisandro/MMTF/tree/master/Tests) contains a suite for regression testing.
+
 ### Binary packages
 
 Binary packages for MMTF are also available, but get created only when the version number in the sources is increased. First add http://www.cs.toronto.edu/~modelling/mmtf/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMTF`. You can also install a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
