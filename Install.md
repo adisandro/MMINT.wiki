@@ -1,4 +1,4 @@
-To use MMTF, one can either download the sources in the Eclipse workspace and then `Run As > Eclipse Application`, or use the binary packages. The requirements must be met in both cases.
+To use MMTF, one can either import the sources in the Eclipse workspace (`File > Import` and then `Existing Projects into Workspace` under the `General` category or `Projects from Git` under the `Git` category), then right-click on any project and `Run As > Eclipse Application`, or use the binary packages. The requirements must be met in both cases.
 
 ### Requirements
 
