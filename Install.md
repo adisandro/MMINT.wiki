@@ -24,4 +24,4 @@ Required projects are under the [Core](https://github.com/adisandro/MMINT/tree/m
 
 ### Binary packages
 
-Binary packages for MMINT are also available, but get created only when the version number in the sources is increased. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`. You can also install a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
+Binary packages for MMINT are also available, but get created only when the version number in the sources is increased. First add http://www.cs.toronto.edu/~modelling/mmtf/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`. You can also install a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
