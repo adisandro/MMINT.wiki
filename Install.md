@@ -2,6 +2,8 @@ To use MMINT, one can either use the binary packages or build the sources. The r
 
 ### Requirements
 
+Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
+
 * Java 8
 * Eclipse Modeling Tools, Luna Release (use `Help > Install New Software` to add the following components)
  * Graphical Modeling Framework (GMF) Tooling SDK
@@ -14,12 +16,14 @@ To use MMINT, one can either use the binary packages or build the sources. The r
  * (Required for Modelepedia ClassDiagram) ATL SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
  * (Optional) EMF Compare UML2 Integration
+* (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
 * (Optional) EMFtoCSP -> Available at https://github.com/atlanmod/EMFtoCSP
-* (Optional) Z3 SMT Solver -> Available at http://z3.codeplex.com
 
 ### Binary packages
 
-Binary packages for MMINT are automatically created at each commit. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`. You can also install the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
+Binary packages for MMINT are automatically created at each commit. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`. You can install `MU-MMINT` if you want a version of MMINT that supports May Uncertainty.
+
+You can also install the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
 
 ### Sources
 
