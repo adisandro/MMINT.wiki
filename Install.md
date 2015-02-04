@@ -12,7 +12,7 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
  * Papyrus UML
  * Xtext SDK
  * Acceleo
- * (Required for Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
+ * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
  * (Required for Modelepedia ClassDiagram) ATL SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
  * (Optional) EMF Compare UML2 Integration
@@ -21,9 +21,9 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
 
 ### Binary packages
 
-Binary packages for MMINT are automatically created at each commit. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`. You can install `MU-MMINT` if you want a version of MMINT that supports May Uncertainty.
+Binary packages for MMINT are automatically created at each commit. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`.
 
-You can also install the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category.
+You can also install `MU-MMINT` (a version of MMINT that supports May Uncertainty), the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, and Eclipse will take care of the dependencies.
 
 ### Sources
 
