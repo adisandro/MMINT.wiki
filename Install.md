@@ -8,12 +8,12 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
 * Eclipse Modeling Tools, Luna Release (use `Help > Install New Software` to add the following components)
  * Graphical Modeling Framework (GMF) Tooling SDK
  * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
- * OCL Examples and Editors
+ * OCL Examples and Editors SDK
  * Papyrus UML
- * Xtext SDK
+ * Xtext Complete SDK
  * Acceleo
  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
- * (Required for Modelepedia ClassDiagram) ATL SDK
+ * (Required for Modelepedia ClassDiagram) ATL SDK - ATLAS Transformation Language SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
  * (Optional) EMF Compare UML2 Integration
 * (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
