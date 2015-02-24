@@ -10,7 +10,6 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
  * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
  * OCL Examples and Editors SDK
  * Papyrus UML
- * Xtext Complete SDK
  * Acceleo
  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
  * (Required for Modelepedia ClassDiagram) ATL SDK - ATLAS Transformation Language SDK
