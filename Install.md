@@ -5,7 +5,7 @@ To use MMINT, one can either use the binary packages or build the sources. The r
 Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
 
 * Java 8
-* Eclipse Modeling Tools, Luna Release (use `Help > Install New Software` to add the following components)
+* Eclipse Modeling Tools, Mars Release (use `Help > Install New Software` to add the following components)
  * Graphical Modeling Framework (GMF) Tooling SDK
  * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
  * OCL Examples and Editors SDK
@@ -14,7 +14,6 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
  * (Required for Modelepedia ClassDiagram) ATL SDK - ATLAS Transformation Language SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
- * (Optional) EMF Compare UML2 Integration
 * (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
 * (Optional) EMFtoCSP -> Available at https://github.com/atlanmod/EMFtoCSP
 
