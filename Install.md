@@ -8,7 +8,7 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
 * Eclipse Modeling Tools, Mars Release (use `Help > Install New Software` to add the following components)
  * Graphical Modeling Framework (GMF) Tooling SDK
  * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
- * OCL Examples and Editors SDK
+ * Xtend IDE
  * Papyrus UML
  * Acceleo
  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
