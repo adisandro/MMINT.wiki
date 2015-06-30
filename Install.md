@@ -15,7 +15,7 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
  * (Required for Modelepedia ClassDiagram) ATL SDK - ATLAS Transformation Language SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
 * (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
-* (Optional) EMFtoCSP -> Available at https://github.com/atlanmod/EMFtoCSP
+* (Optional) EMFtoCSP -> Available at https://github.com/SOM-Research/EMFtoCSP
 
 ### Binary packages
 
