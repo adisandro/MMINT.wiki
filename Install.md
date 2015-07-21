@@ -1,21 +1,4 @@
-To use MMINT, one can either use the binary packages or build the sources. The requirements must be met in both cases (binary packages will automatically take care of Eclipse dependencies).
-
-### Requirements
-
-Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
-
-* Java 8
-* Eclipse Modeling Tools, Mars Release (use `Help > Install New Software` to add the following components)
- * Graphical Modeling Framework (GMF) Tooling SDK
- * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
- * Xtend IDE
- * Papyrus UML
- * Acceleo
- * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
- * (Required for Modelepedia ClassDiagram) ATL SDK - ATLAS Transformation Language SDK
- * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
-* (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
-* (Optional) EMFtoCSP -> Available at https://github.com/SOM-Research/EMFtoCSP
+The preferred way of using MMINT is by installing the binary packages. Alternatively, one can download and build the sources. Please take a look at the software requirements section below to check that your system can run MMINT (binary packages will automatically take care of Eclipse dependencies).
 
 ### Binary packages
 
@@ -28,3 +11,20 @@ You can also install `MU-MMINT` (a version of MMINT that supports May Uncertaint
 Building the sources requires using Git as version control system (http://git-scm.com/). To import the sources in your Eclipse workspace, use `File > Import` and then `Projects from Git` under the `Git` category. Then, right-click on any project and `Run As > Eclipse Application`.
 
 The projects are under the [plugins](https://github.com/adisandro/MMINT/tree/master/plugins) directory: required ones under [Core](https://github.com/adisandro/MMINT/tree/master/plugins/Core), recommended under [Core-Types](https://github.com/adisandro/MMINT/tree/master/plugins/Core-Types), optional under [Types](https://github.com/adisandro/MMINT/tree/master/plugins/Types) and projects that deal with external tools under [External](https://github.com/adisandro/MMINT/tree/master/plugins/External). The [features](https://github.com/adisandro/MMINT/tree/master/features) directory contains the logical units of functionality, [tests](https://github.com/adisandro/MMINT/tree/master/tests) contains a suite for regression testing, [releng](https://github.com/adisandro/MMINT/tree/master/releng) contains the release engineering code, and [examples](https://github.com/adisandro/MMINT/tree/master/examples) contains artifacts created with MMINT for various papers.
+
+### Software Requirements
+
+Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
+
+* Java 8
+* Eclipse Modeling Tools, Mars Release (use `Help > Install New Software` to add the following components)
+ * Graphical Modeling Framework (GMF) Tooling SDK
+ * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
+ * Xtend IDE
+ * Papyrus UML
+ * Acceleo
+ * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
+ * (Required for Modelepedia ClassDiagram) ATL SDK - ATL Transformation Language SDK
+ * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
+* (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
+* (Optional) EMFtoCSP -> Available at https://github.com/SOM-Research/EMFtoCSP
