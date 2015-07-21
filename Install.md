@@ -12,6 +12,8 @@ Building the sources requires using Git as version control system (http://git-sc
 
 The projects are under the [plugins](https://github.com/adisandro/MMINT/tree/master/plugins) directory: required ones under [Core](https://github.com/adisandro/MMINT/tree/master/plugins/Core), recommended under [Core-Types](https://github.com/adisandro/MMINT/tree/master/plugins/Core-Types), optional under [Types](https://github.com/adisandro/MMINT/tree/master/plugins/Types) and projects that deal with external tools under [External](https://github.com/adisandro/MMINT/tree/master/plugins/External). The [features](https://github.com/adisandro/MMINT/tree/master/features) directory contains the logical units of functionality, [tests](https://github.com/adisandro/MMINT/tree/master/tests) contains a suite for regression testing, [releng](https://github.com/adisandro/MMINT/tree/master/releng) contains the release engineering code, and [examples](https://github.com/adisandro/MMINT/tree/master/examples) contains artifacts created with MMINT for various papers.
 
+Maven and Tycho are used for build automation tasks. Importing the sources in Eclipse will show errors unless `m2e - Maven Integration for Eclipse` is installed. Those errors can be otherwise ignored, they just affect the build automation phase.
+
 ### Software Requirements
 
 Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
