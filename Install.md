@@ -4,7 +4,7 @@ The preferred way of using MMINT is by installing the binary packages. Alternati
 
 Binary packages for MMINT are automatically created at each commit. First add http://www.cs.toronto.edu/~modelling/mmint/updates to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`.
 
-You can also install `MU-MMINT` (a version of MMINT that supports May Uncertainty), the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, and Eclipse will take care of the dependencies.
+You can also install `MU-MMINT` (a version of MMINT that supports May Uncertainty), the `Z3` and `EMFToCSP` interfaces, and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, as highlighted in the software requirements section below, and Eclipse will take care of the dependencies.
 
 ### Sources
 
@@ -28,5 +28,9 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
  * (Required for Modelepedia ClassDiagram) ATL SDK - ATL Transformation Language SDK
  * (Optional) Eugenia -> Add the software site http://download.eclipse.org/epsilon/updates
-* (Required for MU-MMINT) Z3 SMT Solver -> Available at http://z3.codeplex.com
+* (Required for MU-MMINT and Z3) Z3 SMT Solver -> Available at https://github.com/Z3Prover/z3
 * (Optional) EMFtoCSP -> Available at https://github.com/SOM-Research/EMFtoCSP
+
+### Z3 SMT Solver
+
+The Z3 SMT Solver is required by `MU-MMINT` and `Z3`. Binary packages are available at https://github.com/Z3Prover/bin and sources at https://github.com/Z3Prover/z3. Z3 system libraries in Linux (files libz3.so and libz3java.so) must either be placed in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.
