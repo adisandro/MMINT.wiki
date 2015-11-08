@@ -33,4 +33,4 @@ Optional requirements are marked with (Optional). Requirements marked with (Requ
 
 ### Z3 SMT Solver
 
-The Z3 SMT Solver is required by `MU-MMINT` and `Z3`. Binary packages are available at https://github.com/Z3Prover/releases and sources at https://github.com/Z3Prover/z3. Z3 system libraries in Linux (files libz3.so and libz3java.so) must either be placed in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.
+The Z3 SMT Solver is required by `MU-MMINT` and `Z3`. Sources are available at https://github.com/Z3Prover/z3 and binary packages at https://github.com/Z3Prover/z3/releases. Z3 system libraries in Linux (files libz3.so and libz3java.so under the /bin directory) must either be copied in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.
