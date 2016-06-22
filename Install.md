@@ -21,7 +21,7 @@ Maven and Tycho are used for build automation tasks. Importing the sources in Ec
 Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
 
 * Java 8
-* Eclipse Modeling Tools, Mars Release (use `Help > Install New Software` to add the following components)
+* Eclipse Modeling Tools, Neon Release (use `Help > Install New Software` to add the following components)
  * Graphical Modeling Framework (GMF) Tooling SDK
  * Graphical Modeling Framework (GMF) Tooling - Xtend2 Support
  * Xtend IDE
