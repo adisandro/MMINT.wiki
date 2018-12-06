@@ -18,7 +18,7 @@ Maven and Tycho are used for build automation tasks. Importing the sources in Ec
 
 ### Software Requirements
 
-Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
+Optional requirements are marked with (Optional). Requirements marked with (required for ...) are optional except for the specified component.
 
 * Java 11
 * Eclipse Modeling Tools, 2018-12 Release (use `Help > Install New Software` to add the following components)
