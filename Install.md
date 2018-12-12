@@ -24,6 +24,8 @@ Optional requirements are marked with (Optional). Requirements marked with (requ
 * Eclipse Modeling Tools, 2018-12 Release (use `Help > Install New Software` to add the following components)
   * Papyrus for UML
   * Acceleo
+  * Sirius Specifier Environment
+  * Sirius Properties Views - Specifier Support
   * ATL SDK - ATL Transformation Language SDK (required for Modelepedia ClassDiagram)
 <!--  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
 * (Required for MU-MMINT and Z3) Z3 SMT Solver -> Available at https://github.com/Z3Prover/z3
