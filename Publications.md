@@ -12,4 +12,4 @@
 4. [Lifting model transformations to product lines](https://doi.org/10.1145/2568225.2568267) [ICSE14]
 5. [Enriching megamodel management with collection-based operators](https://doi.org/10.1109/MODELS.2015.7338254) [MoDELS15]
 6. [Migrating Automotive Product Lines: A Case Study](https://doi.org/10.1007/978-3-319-21155-8_7) [ICMT15]
-7. Heterogeneous Megamodel Management using Collection Operators [SoSyM]
+7. Heterogeneous Megamodel Management using Collection Operators [SoSyM] ([[experiments|Publications: SoSyM19]])
