@@ -18,15 +18,16 @@ Maven and Tycho are used for build automation tasks. Importing the sources in Ec
 
 ### Software Requirements
 
-Optional requirements are marked with (Optional). Requirements marked with (required for ...) are optional except for the specified component.
+Optional requirements are marked with (Optional). Requirements marked with (Required for ...) are optional except for the specified component.
 
-* Java 11
-* Eclipse Modeling Tools, 2018-12 Release (use `Help > Install New Software` to add the following components)
-  * Papyrus for UML
+* Java 13
+* Eclipse Modeling Tools, 2019-09 Release (use `Help > Install New Software` to add the following components)
   * Acceleo
-  * Sirius Specifier Environment
+  * Papyrus for UML
   * Sirius Properties Views - Specifier Support
-  * ATL SDK - ATL Transformation Language SDK (required for Modelepedia ClassDiagram)
+  * Sirius Specifier Environment
+  * ATL SDK - ATL Transformation Language SDK _(Required for Modelepedia ClassDiagram)_
+  * VIATRA Query and Transformation SDK _(Required for the development version of MMINT)_
 <!--  * (Required for MU-MMINT and Z3) Henshin SDK -> Add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release
 * (Required for MU-MMINT and Z3) Z3 SMT Solver -> Available at https://github.com/Z3Prover/z3
 
