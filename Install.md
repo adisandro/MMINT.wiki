@@ -14,7 +14,7 @@ Building the sources requires using Git as version control system (http://git-sc
 
 The projects are under the [plugins](https://github.com/adisandro/MMINT/tree/master/plugins) directory: required projects under [Core](https://github.com/adisandro/MMINT/tree/master/plugins/Core), projects that significantly extend functionality under [Core-Extensions](https://github.com/adisandro/MMINT/tree/master/plugins/Core-Extensions), optional and domain specific projects under [Types](https://github.com/adisandro/MMINT/tree/master/plugins/Types) and projects that deal with external tools under [External](https://github.com/adisandro/MMINT/tree/master/plugins/External). The [features](https://github.com/adisandro/MMINT/tree/master/features) directory contains the logical units of functionality, [tests](https://github.com/adisandro/MMINT/tree/master/tests) contains a suite for regression testing, [releng](https://github.com/adisandro/MMINT/tree/master/releng) contains the release engineering code, and [examples](https://github.com/adisandro/MMINT/tree/master/examples) contains artifacts created with MMINT for various papers.
 
-Maven and Tycho are used for build automation tasks. Importing the sources in Eclipse will show errors unless `m2e - Maven Integration for Eclipse` is installed. Those errors can be otherwise ignored, they just affect the build automation phase.
+Maven and Tycho are used for build automation tasks. Importing the sources in Eclipse will give you errors unless `m2e - Maven Integration for Eclipse` is installed.
 
 ### Software Requirements
 
@@ -33,4 +33,4 @@ Requirements marked with (Required for ...) are optional except for the specifie
 
 ### Z3 SMT Solver
 
-The Z3 SMT Solver is required by `MU-MMINT` and `Z3`. Sources are available at https://github.com/Z3Prover/z3 and binary packages at https://github.com/Z3Prover/z3/releases. Z3 system libraries in Linux (files libz3.so and libz3java.so under the /bin directory) must either be copied in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.-->
+The Z3 SMT Solver is only required if installing `MU-MMINT` or `Z3`. Sources are available at https://github.com/Z3Prover/z3 and binary packages at https://github.com/Z3Prover/z3/releases. Z3 system libraries in Linux (files libz3.so and libz3java.so under the /bin directory) must either be copied in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.
