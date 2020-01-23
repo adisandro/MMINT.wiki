@@ -8,4 +8,4 @@ MMINT provides a graphical form of megamodel called a **Model Interconnection Di
 
 To sum up, the Type MID allows the user to view and modify the model/relationship/operator type hierarchy at runtime, while an Instance MID is used to interactively create instances of model/relationship types and to apply operators to them.
 
-MMINT is used by the Software Engineering group as a common research platform and prototyping workbench, and it is rapidly evolving: see [[Install]], [[Documentation]] and [[Publications]]. Disclaimer: please be aware that the project is not targeting a production-ready software, but rather is trying to make our efforts available to the research community. As such, you will most certainly run into bugs.
+MMINT is used by the Software Engineering group as a common research platform and prototyping workbench, and it is rapidly evolving: see [[Install]]<!--, [[Documentation]]--> and [[Publications]]. Disclaimer: please be aware that the project is not targeting a production-ready software, but rather is trying to make our efforts available to the research community. As such, you will most certainly run into bugs.
