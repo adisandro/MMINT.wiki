@@ -4,7 +4,7 @@ The preferred way of using MMINT is by installing the binary packages. Alternati
 
 Binary packages for MMINT are automatically created at each release. First add `https://adisandro.github.io/mmint/release` to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`.
 
-You can also install `MU-MMINT` (a version of MMINT that supports design uncertainty using the MAVO framework), and a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, as highlighted in the software requirements section below, and Eclipse will take care of the dependencies.
+You can also install<!-- `MU-MMINT` (a version of MMINT that supports design uncertainty using the MAVO framework), and--> a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, as highlighted in the software requirements section below, and Eclipse will take care of the dependencies.
 
 Binary packages for the current development version of MMINT are similarly available using the software site `https://adisandro.github.io/mmint/develop`.
 
@@ -29,8 +29,8 @@ Requirements marked with _(Required for ...)_ are optional except for the specif
   * VIATRA Query and Transformation SDK
   * ATL SDK - ATL Transformation Language SDK _(Required for Modelepedia ClassDiagram)_
   * Henshin SDK _(Required for MU-MMINT and Z3, add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release)_
-* Z3 SMT Solver _(Required for MU-MMINT and Z3, available at https://github.com/Z3Prover/z3)_
+<!--* Z3 SMT Solver _(Required for MU-MMINT and Z3, available at https://github.com/Z3Prover/z3)_
 
 ### Z3 SMT Solver
 
-The Z3 SMT Solver is only required if installing `MU-MMINT` or `Z3`. Sources are available at https://github.com/Z3Prover/z3 and binary packages at https://github.com/Z3Prover/z3/releases. Z3 system libraries in Linux (files libz3.so and libz3java.so under the /bin directory) must either be copied in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.
+The Z3 SMT Solver is only required if installing `MU-MMINT` or `Z3`. Sources are available at https://github.com/Z3Prover/z3 and binary packages at https://github.com/Z3Prover/z3/releases. Z3 system libraries in Linux (files libz3.so and libz3java.so under the /bin directory) must either be copied in a standard library path (e.g. /usr/lib), or their location added to the LD_LIBRARY_PATH environment variable. The location of Z3 system libraries in Windows (the /bin directory) must be added to the PATH environment variable.-->
