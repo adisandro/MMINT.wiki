@@ -20,8 +20,8 @@ Maven and Tycho are used for build automation tasks. Importing the sources in Ec
 
 Requirements marked with _(Required for ...)_ are optional except for the specified component.
 
-* Java 13
-* Eclipse Modeling Tools, 2019-12 Release (once installed, use `Help > Install New Software` to add the following components)
+* Java 14
+* Eclipse Modeling Tools, 2020-03 Release (once installed, use `Help > Install New Software` to add the following components)
   * Acceleo
   * Papyrus for UML
   * Sirius Properties Views - Specifier Support
