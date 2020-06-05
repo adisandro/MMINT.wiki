@@ -1,4 +1,18 @@
-The preferred way of using MMINT is by installing the binary packages. Alternatively, one can download and build the sources. Please take a look at the software requirements section below to check that your system can run MMINT (binary packages will automatically take care of Eclipse dependencies).
+The easiest way of installing MMINT is using the binary packages. Alternatively, you can download and build the sources. Please take a look at the software requirements first to check that your system can run MMINT (binary packages will automatically take care of Eclipse dependencies).
+
+### Software Requirements
+
+Requirements marked with _(Required for ...)_ are optional except for the specified component.
+
+* Java 14
+* Eclipse Modeling Tools, 2020-03 Release (once installed, use `Help > Install New Software` to add the following components)
+  * Acceleo
+  * Papyrus for UML
+  * Sirius Properties Views - Specifier Support
+  * Sirius Specifier Environment
+  * VIATRA Query and Transformation SDK
+  * ATL SDK - ATL Transformation Language SDK _(Required for Modelepedia ClassDiagram)_
+  * Henshin SDK _(Required for MU-MMINT and Z3, add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release)_
 
 ### Binary packages
 
@@ -15,20 +29,6 @@ Building the sources requires using Git as version control system (http://git-sc
 The projects are under the [plugins](https://github.com/adisandro/MMINT/tree/master/plugins) directory: required projects under [Core](https://github.com/adisandro/MMINT/tree/master/plugins/Core), projects that significantly extend functionality under [Core-Extensions](https://github.com/adisandro/MMINT/tree/master/plugins/Core-Extensions), optional and domain specific projects under [Types](https://github.com/adisandro/MMINT/tree/master/plugins/Types) and projects that deal with external tools under [External](https://github.com/adisandro/MMINT/tree/master/plugins/External). The [features](https://github.com/adisandro/MMINT/tree/master/features) directory contains the logical units of functionality, [tests](https://github.com/adisandro/MMINT/tree/master/tests) contains a suite for regression testing, [releng](https://github.com/adisandro/MMINT/tree/master/releng) contains the release engineering code, and [examples](https://github.com/adisandro/MMINT/tree/master/examples) contains artifacts created with MMINT for various papers.
 
 Maven and Tycho are used for build automation tasks. Importing the sources in Eclipse will give you errors unless `m2e - Maven Integration for Eclipse` is installed.
-
-### Software Requirements
-
-Requirements marked with _(Required for ...)_ are optional except for the specified component.
-
-* Java 14
-* Eclipse Modeling Tools, 2020-03 Release (once installed, use `Help > Install New Software` to add the following components)
-  * Acceleo
-  * Papyrus for UML
-  * Sirius Properties Views - Specifier Support
-  * Sirius Specifier Environment
-  * VIATRA Query and Transformation SDK
-  * ATL SDK - ATL Transformation Language SDK _(Required for Modelepedia ClassDiagram)_
-  * Henshin SDK _(Required for MU-MMINT and Z3, add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release)_
 <!--* Z3 SMT Solver _(Required for MU-MMINT and Z3, available at https://github.com/Z3Prover/z3)_
 
 ### Z3 SMT Solver
