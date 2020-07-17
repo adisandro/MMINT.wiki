@@ -18,7 +18,7 @@ Requirements marked with _(Required for ...)_ are optional except for the specif
 
 Binary packages for MMINT are automatically created at each release. First add `https://adisandro.github.io/mmint/release` to the list of software sites in Eclipse (`Help > Install New Software > Available Software Sites`). Then, look under the `Modeling` category and install `MMINT`.
 
-You can also install<!-- `MU-MMINT` (a version of MMINT that supports design uncertainty using the MAVO framework), and--> a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, as highlighted in the software requirements section below, and Eclipse will take care of the dependencies.
+You can also install `MMINT-A` (a version of MMINT that supports automotive assurance cases), and<!-- `MU-MMINT` (a version of MMINT that supports design uncertainty using the MAVO framework), and--> a selection of pre-packaged model types, relationship types and operators under the `Modelepedia` category. Remember to add the additional software sites that are required for the components you are installing, as highlighted in the software requirements section above, and Eclipse will take care of the dependencies.
 
 Binary packages for the current development version of MMINT are similarly available using the software site `https://adisandro.github.io/mmint/develop`.
 
