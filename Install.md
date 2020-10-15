@@ -4,12 +4,13 @@ The easiest way of installing MMINT is using the binary packages. Alternatively,
 
 Requirements marked with _(Required for ...)_ are optional except for the specified component.
 
-* Java 14
+* Java >= 14
 * Eclipse Modeling Tools, 2020-06 Release (once installed, use `Help > Install New Software` to add the following components)
   * Acceleo
   * Papyrus for UML
   * Sirius Properties Views - Specifier Support
   * Sirius Specifier Environment
+  * Sirius Integration with Xtext
   * VIATRA Query and Transformation SDK
   * ATL SDK - ATL Transformation Language SDK _(Required for Modelepedia ClassDiagram)_
   * Henshin SDK _(Required for MU-MMINT and Z3, add the software site http://download.eclipse.org/modeling/emft/henshin/updates/release)_
