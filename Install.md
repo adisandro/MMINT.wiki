@@ -5,7 +5,7 @@ The easiest way of installing MMINT is using the binary packages. Alternatively,
 Requirements marked with _(Required for ...)_ are optional except for the specified component.
 
 * Java >= 14
-* Eclipse Modeling Tools, 2020-06 Release (once installed, use `Help > Install New Software` to add the following components)
+* Eclipse Modeling Tools 2020-06. Once installed, use `Help > Install New Software` to add the following components:
   * Acceleo
   * Papyrus for UML
   * Sirius Properties Views - Specifier Support
