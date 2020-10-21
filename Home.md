@@ -6,6 +6,4 @@
 
 MMINT provides a graphical form of megamodel called a **Model Interconnection Diagram (MID)** as the interface through which to perform actions. In addition to the standard megamodel interactions already supported by existing interactive model management techniques, MMINT provides support for an additional layer, the **Type megamodel**, representing the collection of metamodels, relationships and transformations between them. The Type megamodel can be examined, modified and extended at runtime, allowing the user to have a dynamic type system and a reconfigurable workbench.
 
-To sum up, the Type MID allows the user to view and modify the model/relationship/operator type hierarchy at runtime, while an Instance MID is used to interactively create instances of model/relationship types and to apply operators to them.
-
 MMINT is used by the Software Engineering group as a common research platform and prototyping workbench, and it is rapidly evolving: check how to [install](Install) it and the relevant [publications](Publications). Disclaimer: please be aware that the project is not targeting a production-ready software, but rather is trying to make our efforts available to the research community. As such, you will most certainly run into bugs.
