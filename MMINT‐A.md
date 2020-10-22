@@ -1,1 +1,0 @@
-MMINT-A is a version of MMINT for automotive safety assurance.
